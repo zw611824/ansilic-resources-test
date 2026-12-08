@@ -15,6 +15,16 @@
       "version": "1.0.1",
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zw611824/ansilic-resources-test/SDK/AS32x601-v1.0.1.zip",
       "sha256": "329A946218056936B0F0B2407588E4C0D9C2060232B7F6B3A3816DF58FB561E5"
+    },
+    "ide-ansilic-studio": {
+      "version": "1.0.1",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zw611824/ansilic-resources-test/IDE/ansilic-studio-v1.0.1.zip",
+      "sha256": "2F42C062265CED97E959C34C3200DE1EB84000CB48B3E94322868903697F8F32"
+    },
+    "plugin-ansilic-assistant": {
+      "version": "1.0.1",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zw611824/ansilic-resources-test/plugins/ansilic-assistant-v1.0.1.zip",
+      "sha256": "2F42C062265CED97E959C34C3200DE1EB84000CB48B3E94322868903697F8F32"
     }
   }
 }
