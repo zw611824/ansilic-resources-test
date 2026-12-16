@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
   "resources": {
-    "skill-as32-build-debug": {
-      "version": "1.0.2",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zw611824/ansilic-resources-test/skills/as32-build-debug-v1.0.2.zip",
-      "sha256": "37941A4022A655E92FEBFA0FA4CB1ADDFC3F6E2E57F66F7FECF8C0C4CEA7BF0D"
-    },
-    "skill-as32-peripheral-codegen": {
-      "version": "1.0.1",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zw611824/ansilic-resources-test/skills/as32-peripheral-codegen-v1.0.1.zip",
-      "sha256": "2F42C062265CED97E959C34C3200DE1EB84000CB48B3E94322868903697F8F32"
-    },
-    "sdk-AS32x601": {
-      "version": "1.0.1",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zw611824/ansilic-resources-test/SDK/AS32x601-v1.0.1.zip",
-      "sha256": "329A946218056936B0F0B2407588E4C0D9C2060232B7F6B3A3816DF58FB561E5"
-    },
     "ide-ansilic-studio": {
-      "version": "1.0.1",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zw611824/ansilic-resources-test/IDE/ansilic-studio-v1.0.1.zip",
-      "sha256": "2F42C062265CED97E959C34C3200DE1EB84000CB48B3E94322868903697F8F32"
+      "version": "1.0.0",
+      "url": "https://gh-proxy.org/https://github.com/zw611824/ansilic-resources-test/releases/download/ide-v1.0.0/Ansilic.Studio.Setup.exe",
+      "sha256": "65ee07f3958d80913667dcf42f1aa37d8e085139846647760fc09cc487afd6a4"
     },
     "plugin-ansilic-assistant": {
-      "version": "1.0.1",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zw611824/ansilic-resources-test/plugins/ansilic-assistant-v1.0.1.zip",
-      "sha256": "2F42C062265CED97E959C34C3200DE1EB84000CB48B3E94322868903697F8F32"
+      "version": "1.0.0",
+      "url": "https://gh-proxy.org/https://github.com/zw611824/ansilic-resources-test/releases/download/assistant-v1.0.0/Ansilic.zip",
+      "sha256": "00c3916c7719ddfe7db9a0e2aa5daae3f15871da6fe641630cb09d37c117a051"
+    },
+    "sdk-AS32x601": {
+      "version": "1.0.0",
+      "url": "https://gh-proxy.org/https://github.com/zw611824/ansilic-resources-test/releases/download/sdk-as32x601-v1.0.0/AS32x601.zip",
+      "sha256": "1b01740c61328d239d834e1854b6336c2e89b187726c8da1838565de100bc72a"
+    },
+    "skill-as32-build-debug": {
+      "version": "1.0.0",
+      "url": "https://gh-proxy.org/https://github.com/zw611824/ansilic-resources-test/releases/download/skill-as32-build-debug-v1.0.0/as32-build-debug.zip",
+      "sha256": "bdfbf391a281bc127a183241325847db89edcda2f68cffc917c784618328097e"
+    },
+    "skill-as32-peripheral-codegen": {
+      "version": "1.0.0",
+      "url": "https://gh-proxy.org/https://github.com/zw611824/ansilic-resources-test/releases/download/skill-as32-peripheral-codegen-v1.0.0/as32-peripheral-codegen.zip",
+      "sha256": "30d6caec0067e62b2487a939bf805cb0a8152d9d765ed9080e3b36fe8047f56d"
     }
   }
 }
