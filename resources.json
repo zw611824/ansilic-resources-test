@@ -4,27 +4,32 @@
     "ide-ansilic-studio": {
       "version": "1.0.0",
       "url": "https://gh-proxy.org/https://github.com/zw611824/ansilic-resources-test/releases/download/ide-v1.0.0/Ansilic.Studio.Setup.exe",
-      "sha256": "65ee07f3958d80913667dcf42f1aa37d8e085139846647760fc09cc487afd6a4"
+      "sha256": "fd57699415789b704777ca111278169b492e4ae097ec4351ce659195f80b47e2",
+      "size": 482340013
     },
     "plugin-ansilic-assistant": {
       "version": "1.0.0",
       "url": "https://gh-proxy.org/https://github.com/zw611824/ansilic-resources-test/releases/download/assistant-v1.0.0/Ansilic.Assistant.zip",
-      "sha256": "00d85baacc60938843f03e045682590c3db77668aef6394c9cb0ce0785b00707"
+      "sha256": "00d85baacc60938843f03e045682590c3db77668aef6394c9cb0ce0785b00707",
+      "size": 204188250
     },
     "sdk-AS32x601": {
       "version": "1.0.0",
       "url": "https://gh-proxy.org/https://github.com/zw611824/ansilic-resources-test/releases/download/sdk-as32x601-v1.0.0/AS32x601.zip",
-      "sha256": "1b01740c61328d239d834e1854b6336c2e89b187726c8da1838565de100bc72a"
+      "sha256": "1b01740c61328d239d834e1854b6336c2e89b187726c8da1838565de100bc72a",
+      "size": 3632475
     },
     "skill-as32-build-debug": {
       "version": "1.0.0",
       "url": "https://gh-proxy.org/https://github.com/zw611824/ansilic-resources-test/releases/download/skill-as32-build-debug-v1.0.0/as32-build-debug.zip",
-      "sha256": "bdfbf391a281bc127a183241325847db89edcda2f68cffc917c784618328097e"
+      "sha256": "c159d5525f1a8d8dc197664b255fd5b8aee63a0e78bfdb8d54ddf452706b41b6",
+      "size": 28214
     },
     "skill-as32-peripheral-codegen": {
       "version": "1.0.0",
       "url": "https://gh-proxy.org/https://github.com/zw611824/ansilic-resources-test/releases/download/skill-as32-peripheral-codegen-v1.0.0/as32-peripheral-codegen.zip",
-      "sha256": "30d6caec0067e62b2487a939bf805cb0a8152d9d765ed9080e3b36fe8047f56d"
+      "sha256": "40cf8cd09b218539f8b4cd4785baf8efc30028d70fdaffcc0ab01b7793493721",
+      "size": 56988
     }
   }
 }
