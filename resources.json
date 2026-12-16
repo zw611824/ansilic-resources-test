@@ -8,8 +8,8 @@
     },
     "plugin-ansilic-assistant": {
       "version": "1.0.0",
-      "url": "https://gh-proxy.org/https://github.com/zw611824/ansilic-resources-test/releases/download/assistant-v1.0.0/Ansilic.zip",
-      "sha256": "00c3916c7719ddfe7db9a0e2aa5daae3f15871da6fe641630cb09d37c117a051"
+      "url": "https://gh-proxy.org/https://github.com/zw611824/ansilic-resources-test/releases/download/assistant-v1.0.0/Ansilic.Assistant.zip",
+      "sha256": "00d85baacc60938843f03e045682590c3db77668aef6394c9cb0ce0785b00707"
     },
     "sdk-AS32x601": {
       "version": "1.0.0",
