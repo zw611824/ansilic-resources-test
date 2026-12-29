@@ -19,10 +19,10 @@
       "version": "1.0.0"
     },
     "skill-as32-build-debug": {
-      "sha256": "c159d5525f1a8d8dc197664b255fd5b8aee63a0e78bfdb8d54ddf452706b41b6",
-      "size": 28214,
-      "url": "https://gh-proxy.org/https://github.com/zw611824/ansilic-resources-test/releases/download/skill-as32-build-debug-v1.0.0/as32-build-debug.zip",
-      "version": "1.0.0"
+      "sha256": "2c910e8f2b37246a80af083db65d42235ca1c565bc94cc307d7388a29b55a45f",
+      "size": 32738,
+      "url": "https://gh-proxy.org/https://github.com/zw611824/ansilic-resources-test/releases/download/skill-as32-build-debug-v1.0.1/as32-build-debug.zip",
+      "version": "1.0.1"
     },
     "skill-as32-peripheral-codegen": {
       "sha256": "0a410ca6df5e512d6384597211d6a34fcfd0be5209611728757cb070212ae5ba",
